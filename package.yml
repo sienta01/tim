@@ -428,3 +428,13 @@ matches:
       params:
         format: "%d/%m/%y"       
        
+- trigger: ";introp"
+  replace: |
+    CPPT Infeksi Tropis {{datetoday}}
+    
+  vars:
+    - name: datetoday
+      type: date
+      params:
+        format: "%d/%m/%y"       
+       
