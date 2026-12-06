@@ -438,7 +438,7 @@ matches:
       params:
         format: "%d/%m/%y"       
        
-- trigger: ";edukasi"
+- trigger: ";edu"
   replace: "01.49.101"
 
 - trigger: ";vum"
