@@ -451,3 +451,6 @@ matches:
   replace: |
     Hasil visite:
     - Terapi lanjut
+
+- trigger: ";sm"
+  replace: "- Cek Septic Marker sesuai klinis"
