@@ -446,3 +446,8 @@ matches:
 
 - trigger: ";vintensif"
   replace: "Visite Dokter Subspesialis Intensive Care ~ 01.01.011"
+
+- trigger: ";vlanjut"
+  replace: |
+    Hasil visite:
+    - Terapi lanjut
