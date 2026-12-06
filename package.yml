@@ -447,7 +447,7 @@ matches:
 - trigger: ";vint"
   replace: "01.01.011"
 
-- trigger: ";vlanjut"
+- trigger: ";vlanj"
   replace: |
     Hasil visite:
     - Terapi lanjut
