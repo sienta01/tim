@@ -439,13 +439,13 @@ matches:
         format: "%d/%m/%y"       
        
 - trigger: ";edukasi"
-  replace: "Edukasi Kesehatan Individu ~ 01.49.101"
+  replace: "01.49.101"
 
-- trigger: ";vumum"
-  replace: "Visite Dokter ~ 01.01.010"
+- trigger: ";vum"
+  replace: "01.01.010"
 
-- trigger: ";vintensif"
-  replace: "Visite Dokter Subspesialis Intensive Care ~ 01.01.011"
+- trigger: ";vint"
+  replace: "01.01.011"
 
 - trigger: ";vlanjut"
   replace: |
